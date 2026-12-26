@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>UNMUTE. — The internet doesn't have to be a cruel place</title>
+    <meta name="description" content="UNMUTE. is a Nigerian-focused digital movement that helps young people recognise online hate, respond safely and build kinder online communities. An initiative of Segun Ogunsunlade." />
+    <meta name="theme-color" content="#101A24" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="UNMUTE. — Make kindness louder" />
+    <meta property="og:description" content="Recognise online hate. Respond safely. Build kinder communities." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <script src="/pwa.js" defer></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Netlify Forms needs a static copy of each form so it can detect it at deploy time -->
+    <form name="ambassador" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input name="bot-field" /><input name="name" /><input name="email" /><input name="role" /><input name="organisation" /><input name="location" /><textarea name="motivation"></textarea>
+    </form>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

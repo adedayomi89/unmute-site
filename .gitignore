@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+.env
+desktop/www/
+mobile/www/
+mobile/android/
+desktop/dist/
+desktop/node_modules/
+mobile/node_modules/
+*.jks
